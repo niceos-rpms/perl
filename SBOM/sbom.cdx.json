@@ -1,0 +1,174 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.perl.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "5.42.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "ab51ddb412bd214f2c1870fe9aaa5048586911735def5379450a381dccc3b22d"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "19d47d38d871cfdc564d4d368b4a9de0be9b2d037183c0905d58de426c936334"
+        }
+      ],
+      "purl": "pkg:rpm/perl@5.42.0-1",
+      "type": "library",
+      "version": "5.42.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "73cf6cc1ea2b2b1c110a18c14bbbc73a362073003893ffcedc26d22ebdbdd0c3"
+        }
+      ],
+      "name": "perl-5.42.0.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.cpan.org/src/5.0/perl-5.42.0.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "perl-5.42.0.tar.xz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a1b0c0fc2011b9ccd0b62156fe1df3e3aba0cc94bb1233fd8bda2e72d1107ef5"
+        }
+      ],
+      "name": "macros.perl",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "5"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "macros.perl"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "macros.perl"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2ee0208790eedf766d8daa5199f58b0f59be27d4c1324854a54bd9079ed991d1"
+        }
+      ],
+      "name": "niceos-cpan-wrapper.sh",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "6"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "niceos-cpan-wrapper.sh"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "niceos-cpan-wrapper.sh"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.perl.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "5.42.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "ab51ddb412bd214f2c1870fe9aaa5048586911735def5379450a381dccc3b22d"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "19d47d38d871cfdc564d4d368b4a9de0be9b2d037183c0905d58de426c936334"
+        }
+      ],
+      "purl": "pkg:rpm/perl@5.42.0-1",
+      "type": "library",
+      "version": "5.42.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

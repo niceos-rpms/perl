@@ -1,0 +1,66 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 3,
+    "total": 3
+  },
+  "items": [
+    {
+      "dst_name": "perl-5.42.0.tar.xz",
+      "gost12": "9effac9d5921e28e1507d7f90669f0a940c13426a26e6fd23e6ee8d314bb0f3d",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "perl-5.42.0.tar.xz",
+      "remote_url": "https://www.cpan.org/src/5.0/perl-5.42.0.tar.xz",
+      "sha256": "73cf6cc1ea2b2b1c110a18c14bbbc73a362073003893ffcedc26d22ebdbdd0c3",
+      "size": 14400988,
+      "token": "https://www.cpan.org/src/5.0/perl-5.42.0.tar.xz",
+      "wanted": "perl-5.42.0.tar.xz"
+    },
+    {
+      "dst_name": "macros.perl",
+      "gost12": "58bb190878d7f4988c67e604d095d19e14e357efbad11f99689d4171ff08f4a1",
+      "index": 5,
+      "kind": "Source",
+      "pool_path": "macros.perl",
+      "remote_url": null,
+      "sha256": "a1b0c0fc2011b9ccd0b62156fe1df3e3aba0cc94bb1233fd8bda2e72d1107ef5",
+      "size": 7022,
+      "token": "macros.perl",
+      "wanted": "macros.perl"
+    },
+    {
+      "dst_name": "niceos-cpan-wrapper.sh",
+      "gost12": "7b2c5ad0d98ae5b19dfd02d218b90e216f96f2bb157b0c1c072188e4406caa16",
+      "index": 6,
+      "kind": "Source",
+      "pool_path": "niceos-cpan-wrapper.sh",
+      "remote_url": null,
+      "sha256": "2ee0208790eedf766d8daa5199f58b0f59be27d4c1324854a54bd9079ed991d1",
+      "size": 3111,
+      "token": "niceos-cpan-wrapper.sh",
+      "wanted": "niceos-cpan-wrapper.sh"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "5.42.0-1",
+    "name": "perl",
+    "release": "1",
+    "version": "5.42.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl.spec",
+    "gost12": "cf4b8a0d93dbdf00c7c1d4a53c2c1fc84f95d3388395d31c6f65a8b92d373406",
+    "preprocessed_sha256": "801e567e8362ee2454b98ab3ee303b681e296c6f5b1b89f92fc7ec9f4ab3a5ac",
+    "sha256": "ab51ddb412bd214f2c1870fe9aaa5048586911735def5379450a381dccc3b22d"
+  }
+}
