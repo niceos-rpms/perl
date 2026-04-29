@@ -5,7 +5,7 @@
 %global __requires_exclude %{?__requires_exclude:%__requires_exclude|}^perl\\(Locale::Codes::Country_Retired\\)|^perl\\(Locale::Codes::LangFam_Retired\\)|^perl\\(Locale::Codes::Script_Retired\\)|^perl\\(Locale::Codes::LangExt_Codes\\)|^perl\\(Locale::Codes::LangFam_Codes\\)|^perl\\(Locale::Codes::Script_Codes\\)|^perl\\(Locale::Codes::Language_Codes\\)|^perl\\(Locale::Codes::LangExt_Retired\\)|^perl\\(Locale::Codes::Currency_Codes\\)|^perl\\(Locale::Codes::LangVar_Retired\\)|^perl\\(Locale::Codes::Language_Retired\\)|^perl\\(Locale::Codes::Country_Codes\\)|^perl\\(Locale::Codes::LangVar_Codes\\)|^perl\\(Locale::Codes::Currency_Retired\\)
 
 Name:           perl
-Version:        5.42.0
+Version:        5.42.2
 Release:        1%{?dist}
 Summary:        The Perl programming language (interpreter, core modules and tools)
 Summary(ru):    Язык программирования Perl (интерпретатор, базовые модули и утилиты)
@@ -336,5 +336,10 @@ sed -i '/porting\/podcheck.t/d' MANIFEST
 %{_libdir}/perl5/5.42/vendor_perl/*/*.ph
 
 %changelog
+* Wed Apr 29 2026 NiceOS Team <support@niceos.ru> - 5.42.2-1
+- EN: Update perl to version 5.42.2
+- RU: Обновление perl до версии 5.42.2
+
+
 * Wed Jan 07 2026 NiceOS Team <niceos@ncsgp.ru> - 5.42.0-1
 - Initial build for NiceOS (Первая сборка для НАЙС.ОС)
