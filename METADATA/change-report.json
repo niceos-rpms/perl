@@ -1,5 +1,11 @@
 {
-  "actions": [],
+  "actions": [
+    "source_added:perl-5.42.2.tar.xz",
+    "sources_sha256_written",
+    "sources_gost_written",
+    "lock_written",
+    "metadata_written"
+  ],
   "diff": {
     "package": "perl",
     "package_fields": {
@@ -9,8 +15,8 @@
         "old": null
       },
       "evr": {
-        "changed": false,
-        "new": "5.42.0-1",
+        "changed": true,
+        "new": "5.42.2-1",
         "old": "5.42.0-1"
       },
       "name": {
@@ -24,30 +30,33 @@
         "old": "1"
       },
       "version": {
-        "changed": false,
-        "new": "5.42.0",
+        "changed": true,
+        "new": "5.42.2",
         "old": "5.42.0"
       }
     },
     "sources": {
-      "added": [],
+      "added": [
+        "perl-5.42.2.tar.xz"
+      ],
       "changed_same_name": [],
       "kind_or_index_changed": [],
       "new_total": 3,
       "old_total": 3,
-      "removed": [],
+      "removed": [
+        "perl-5.42.0.tar.xz"
+      ],
       "unchanged": [
         "macros.perl",
-        "niceos-cpan-wrapper.sh",
-        "perl-5.42.0.tar.xz"
+        "niceos-cpan-wrapper.sh"
       ]
     },
     "spec": {
       "changed_vs_dst": false,
-      "changed_vs_lock": false,
-      "dst_sha256": "ab51ddb412bd214f2c1870fe9aaa5048586911735def5379450a381dccc3b22d",
+      "changed_vs_lock": true,
+      "dst_sha256": "d718756fe10d21ac6d7bb2f9aeb8a4358dc5373bc1e097c1053adbe20876ceee",
       "exists_in_core": true,
-      "new_sha256": "ab51ddb412bd214f2c1870fe9aaa5048586911735def5379450a381dccc3b22d",
+      "new_sha256": "d718756fe10d21ac6d7bb2f9aeb8a4358dc5373bc1e097c1053adbe20876ceee",
       "old_lock_sha256": "ab51ddb412bd214f2c1870fe9aaa5048586911735def5379450a381dccc3b22d"
     },
     "spec_file": "perl.spec",
@@ -61,5 +70,5 @@
   },
   "mode": "update",
   "package": "perl",
-  "run_id": "20260427T175349Z"
+  "run_id": "20260429T153446Z"
 }
