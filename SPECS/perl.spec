@@ -10,7 +10,7 @@ Release:        1%{?dist}
 Summary:        The Perl programming language (interpreter, core modules and tools)
 Summary(ru):    Язык программирования Perl (интерпретатор, базовые модули и утилиты)
 License:        GPL-1.0-or-later OR Artistic-1.0-Perl
-URL:            https://www.perl.org/
+URL:            https://github.com/Perl/perl5
 Source0:        https://www.cpan.org/src/5.0/%{name}-%{version}.tar.xz
 Source5:        macros.perl
 Source6:        niceos-cpan-wrapper.sh
